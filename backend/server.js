@@ -8,7 +8,7 @@ app.use(express.json());
 
 const connectDB = async () => {
   try {
-    await mongoose.connect("mongodb+srv://shriraam:sharan123@mallbuddy.pevuvqk.mongodb.net/?appName=MallBuddy");
+    await mongoose.connect("<cluster_uri>");
     console.log("Connected to MongoDB Atlas");
   } catch (err) {
     console.error("MongoDB connection error:", err);
